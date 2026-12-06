@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 4.3
+-- Requisitos: Segunda operación real del dominio
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 4.2
+-- Requisitos: BEFORE; regla no expresable con CHECK/UNIQUE/FK; mensaje claro
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

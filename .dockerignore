@@ -1,15 +1,9 @@
-# Responsable: Gael
-# Ejercicio: Parte 3: entorno reproducible
-
 .git
 .env
 .env.*
 .venv
 **/__pycache__
 **/*.pyc
-data
+salida
+practica9-12/evidencias
 base/huellared/datos/generados
-practica6-8/evidencias
-
-# Regenerated reports and exports, not source files.
-salida/

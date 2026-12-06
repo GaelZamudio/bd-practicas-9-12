@@ -1,0 +1,397 @@
+{
+  "consultas": [
+    {
+      "path": "practica9-12/consultas/01-proyeccion.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 1,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/02-duplicados-orden.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 2,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/03-condiciones-like.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 3,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/04-condiciones-between.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 4,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/05-condiciones-in-null.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 5,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/06-agregados-conteo.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 6,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/07-agregados-medidas.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 7,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/08-agrupacion.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 8,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/09-agrupacion-filtro.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 9,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/10-agrupacion-compuesta.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 10,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/11-reunion-interna.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 11,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/12-reunion-externa.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 12,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/13-autorreunion.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 13,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/14-reunion-multiple.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 14,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/15-conjuntos-union.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 15,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/16-conjuntos-interseccion.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 16,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/17-subconsulta-escalar.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 17,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/18-subconsulta-in.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 18,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/19-subconsulta-any-all.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 19,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/20-derivada.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 20,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/21-derivada-agregada.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 21,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/22-correlacion-exists.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 22,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/23-correlacion-not-exists.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 23,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/24-correlacion-todos.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 24,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/25-cte.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 25,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/26-ventana-ranking.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 26,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/consultas/27-ventana-acumulado.sql",
+      "base": "huellared",
+      "grupo": "3.1",
+      "numero": 27,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/cuestionario/21-30.sql",
+      "base": "universidad",
+      "grupo": "3.2",
+      "numero": 21,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/cuestionario/31-40.sql",
+      "base": "universidad",
+      "grupo": "3.2",
+      "numero": 31,
+      "responsable": "josé"
+    },
+    {
+      "path": "practica9-12/almacen/01-analitica.sql",
+      "base": "sismos",
+      "grupo": "3.4",
+      "numero": 1,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/almacen/02-analitica.sql",
+      "base": "sismos",
+      "grupo": "3.4",
+      "numero": 2,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/almacen/03-analitica.sql",
+      "base": "sismos",
+      "grupo": "3.4",
+      "numero": 3,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/integrantes/gael/01-consulta.sql",
+      "base": "huellared",
+      "grupo": "individual-gael",
+      "numero": 1,
+      "responsable": "gael"
+    },
+    {
+      "path": "practica9-12/integrantes/gael/02-consulta.sql",
+      "base": "huellared",
+      "grupo": "individual-gael",
+      "numero": 2,
+      "responsable": "gael"
+    },
+    {
+      "path": "practica9-12/integrantes/gael/03-consulta.sql",
+      "base": "huellared",
+      "grupo": "individual-gael",
+      "numero": 3,
+      "responsable": "gael"
+    },
+    {
+      "path": "practica9-12/integrantes/alejandro/01-consulta.sql",
+      "base": "huellared",
+      "grupo": "individual-alejandro",
+      "numero": 1,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/integrantes/alejandro/02-consulta.sql",
+      "base": "huellared",
+      "grupo": "individual-alejandro",
+      "numero": 2,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/integrantes/alejandro/03-consulta.sql",
+      "base": "huellared",
+      "grupo": "individual-alejandro",
+      "numero": 3,
+      "responsable": "alejandro"
+    },
+    {
+      "path": "practica9-12/integrantes/jose/01-consulta.sql",
+      "base": "huellared",
+      "grupo": "individual-jose",
+      "numero": 1,
+      "responsable": "jose"
+    },
+    {
+      "path": "practica9-12/integrantes/jose/02-consulta.sql",
+      "base": "huellared",
+      "grupo": "individual-jose",
+      "numero": 2,
+      "responsable": "jose"
+    },
+    {
+      "path": "practica9-12/integrantes/jose/03-consulta.sql",
+      "base": "huellared",
+      "grupo": "individual-jose",
+      "numero": 3,
+      "responsable": "jose"
+    }
+  ],
+  "pruebas": [
+    {
+      "path": "practica9-12/pruebas/01-vistas.sql",
+      "base": "huellared",
+      "rol": "admin"
+    },
+    {
+      "path": "practica9-12/pruebas/02-transacciones.sql",
+      "base": "huellared",
+      "rol": "admin"
+    },
+    {
+      "path": "practica9-12/pruebas/03-validacion.sql",
+      "base": "huellared",
+      "rol": "admin"
+    },
+    {
+      "path": "practica9-12/pruebas/04-auditoria.sql",
+      "base": "huellared",
+      "rol": "admin"
+    },
+    {
+      "path": "practica9-12/pruebas/05-derivado.sql",
+      "base": "huellared",
+      "rol": "admin"
+    },
+    {
+      "path": "practica9-12/pruebas/06-procedimientos.sql",
+      "base": "huellared",
+      "rol": "admin"
+    },
+    {
+      "path": "practica9-12/pruebas/07-permisos.sql",
+      "base": "huellared",
+      "rol": "app"
+    },
+    {
+      "path": "practica9-12/pruebas/08-universidad.sql",
+      "base": "universidad_pruebas",
+      "rol": "owner"
+    }
+  ],
+  "migraciones": [
+    {
+      "path": "practica9-12/migraciones/huellared/010-vista-reporte.sql",
+      "base": "huellared"
+    },
+    {
+      "path": "practica9-12/migraciones/huellared/011-vista-seguridad.sql",
+      "base": "huellared"
+    },
+    {
+      "path": "practica9-12/migraciones/huellared/012-vista-actualizable.sql",
+      "base": "huellared"
+    },
+    {
+      "path": "practica9-12/migraciones/huellared/020-historico.sql",
+      "base": "huellared"
+    },
+    {
+      "path": "practica9-12/migraciones/huellared/030-trigger-validacion.sql",
+      "base": "huellared"
+    },
+    {
+      "path": "practica9-12/migraciones/huellared/031-trigger-auditoria.sql",
+      "base": "huellared"
+    },
+    {
+      "path": "practica9-12/migraciones/huellared/032-trigger-derivado.sql",
+      "base": "huellared"
+    },
+    {
+      "path": "practica9-12/migraciones/huellared/040-procedimiento-1.sql",
+      "base": "huellared"
+    },
+    {
+      "path": "practica9-12/migraciones/huellared/041-procedimiento-2.sql",
+      "base": "huellared"
+    },
+    {
+      "path": "practica9-12/migraciones/huellared/050-permisos.sql",
+      "base": "huellared"
+    },
+    {
+      "path": "practica9-12/migraciones/universidad/010-inscritos.sql",
+      "base": "universidad_pruebas"
+    }
+  ],
+  "documentos": [
+    "calculo.md",
+    "vistas.md",
+    "transacciones.md",
+    "consultas.md",
+    "cuestionario/21-30.md",
+    "cuestionario/31-40.md",
+    "almacen.md",
+    "disparadores.md",
+    "procedimientos.md",
+    "permisos.md",
+    "integrantes/gael.md",
+    "integrantes/alejandro.md",
+    "integrantes/jose.md",
+    "reconstruccion.md",
+    "portabilidad.md",
+    "rendimiento.md"
+  ]
+}

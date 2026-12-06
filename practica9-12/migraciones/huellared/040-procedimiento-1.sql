@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 4.3
+-- Requisitos: CREATE PROCEDURE con parámetros, dos tablas, validación, atomicidad
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

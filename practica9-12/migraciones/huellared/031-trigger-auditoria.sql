@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 4.2
+-- Requisitos: AFTER; tabla auxiliar, quién, qué y cuándo
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

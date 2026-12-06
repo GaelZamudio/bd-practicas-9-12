@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 4.4
+-- Requisitos: Revocar escritura directa al rol hr_app; EXECUTE, SECURITY DEFINER, propietario hr_admin y search_path seguro; revocar EXECUTE de PUBLIC
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

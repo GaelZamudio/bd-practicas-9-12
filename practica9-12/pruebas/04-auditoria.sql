@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 4.2
+-- Requisitos: Acción y no acción; comprobar usuario, valores y fecha
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

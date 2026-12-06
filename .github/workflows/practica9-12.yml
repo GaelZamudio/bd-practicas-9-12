@@ -1,0 +1,61 @@
+name: Practice 9-12 checks
+on:
+  pull_request:
+    branches: [practica9-12, master]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_DB: postgres
+          POSTGRES_PASSWORD: p912_ci_demo
+        ports: [5432:5432]
+        options: >-
+          --health-cmd "pg_isready -U postgres -d postgres"
+          --health-interval 2s --health-timeout 5s --health-retries 30
+    env:
+      PGHOST: 127.0.0.1
+      POSTGRES_PORT: "5432"
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: p912_ci_demo
+      POSTGRES_DB: huellared_p912
+      SISMOS_DB: sismos_p912
+      HUELLARED_APP_PASSWORD: p912_app_demo
+      HUELLARED_CONSULTA_PASSWORD: p912_consulta_demo
+      HUELLARED_ADMIN_PASSWORD: p912_admin_demo
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Mark isolated CI cluster
+        run: python -c "import psycopg,os,pathlib; c=psycopg.connect(host=os.environ['PGHOST'],dbname='postgres',user='postgres',password=os.environ['POSTGRES_PASSWORD']); c.execute(pathlib.Path('docker/cluster.sql').read_text()); c.commit(); c.close()"
+      - name: Compile and verify repository structure
+        run: |
+          python -m compileall -q base/huellared docker practica9-12/scripts
+          python practica9-12/scripts/comprobar_estructura.py
+      - name: Rebuild, execute queries and assertion tests
+        env:
+          TARGET_BRANCH: ${{ github.base_ref }}
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p salida
+          mode=desarrollo
+          if [ "$TARGET_BRANCH" = master ]; then mode=entrega; fi
+          python practica9-12/scripts/ejecutar.py "$mode" 2>&1 | tee salida/ci.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: database-results
+          path: salida/
+          if-no-files-found: warn

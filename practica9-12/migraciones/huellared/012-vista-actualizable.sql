@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 2.2
+-- Requisitos: CREATE VIEW; comprobar UPDATE y explicar actualizabilidad
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

@@ -23,8 +23,10 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 def read_database(conn):
+    operational = set(re.findall(r'CREATE TABLE (\w+)', (ROOT/'base/huellared/esquema.sql').read_text(encoding='utf-8-sig')))
     tables = {}
     for (name,) in conn.execute("SELECT tablename FROM pg_tables WHERE schemaname='public' ORDER BY tablename"):
+        if name not in operational: continue
         if not re.fullmatch(r'[a-z_][a-z_0-9]*', name):
             raise ValueError(f'Nombre de tabla no compatible: {name}')
         columns = conn.execute("""
@@ -71,6 +73,7 @@ def read_database(conn):
         JOIN pg_namespace pn ON pn.oid=parent.relnamespace
         WHERE c.contype='f' AND cn.nspname='public' ORDER BY c.conname
     """).fetchall()
+    fks = [fk for fk in fks if fk[1] in tables]
     return tables, fks
 
 

@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 2.4
+-- Requisitos: Objetos auxiliares para edición por lotes; no ejecutar aquí el lote
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

@@ -1,15 +1,10 @@
-# Responsable: Gael
-# Ejercicio: Parte 3: entorno reproducible
-
 .env
 .env.*
 !.env.example
 .venv/
 __pycache__/
 *.pyc
-data/
-base/huellared/datos/generados/
-# practica6-8/relax/grupo.txt must be tracked when generated.
-
-# Regenerated reports and exports, not source files.
 salida/
+base/huellared/datos/generados/
+*.sqlite
+AGENTS.md

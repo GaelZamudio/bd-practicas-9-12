@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 2.2
+-- Requisitos: Omitir columnas sensibles; retirar SELECT de la tabla al rol hr_consulta antes de probar; conceder SELECT solo en vista
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.
