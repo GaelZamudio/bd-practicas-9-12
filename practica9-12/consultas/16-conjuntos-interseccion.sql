@@ -1,5 +1,8 @@
 -- Responsable: Alejandro
 -- Ejercicio: 3.1
 -- Requisitos: INTERSECT o EXCEPT
--- Pregunta: TODO
--- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.
+-- Pregunta: ¿Qué personas son adoptantes y también rescatistas?
+SELECT id_persona FROM adoptante
+INTERSECT
+SELECT id_persona FROM rescatista
+ORDER BY id_persona;
