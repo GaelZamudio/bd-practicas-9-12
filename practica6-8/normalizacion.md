@@ -475,4 +475,7 @@ El 17 de noviembre de 2026 se probó la versión inicial de las migraciones en u
 | Consulta del ejemplo | Vista de reconstrucción creada y privilegio SELECT disponible para huellared_consulta. |
 | Cierres y cubierta | Claves candidatas y cubierta mínima recalculadas para las 23 tablas con el F documentado, sin la inferencia de un episodio por día: equivalencia F/G, determinantes mínimos y ausencia de DF redundantes comprobadas. |
 
-El arranque previo de HuellaRed se comprobó en Docker con PostgreSQL 17: la salida proporcionada registró la carga de 7,205 filas y las migraciones 002–003 con `diferencias=0`. La Parte 3 amplía ese flujo con sismos, consultas y regeneración del grupo; su comando y validación actual están en el [README](../README.md). Las migraciones ya registradas no se repiten.
+El arranque heredado de HuellaRed se conserva en el historial de prácticas 6–8.
+En este repositorio el ejecutor reconstruye las bases de prácticas 9–12; el comando y las
+verificaciones actuales están en el [README](../README.md) y en
+[verificacion.md](../practica9-12/verificacion.md).

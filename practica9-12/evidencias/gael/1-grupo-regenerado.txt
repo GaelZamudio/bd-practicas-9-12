@@ -1,0 +1,24 @@
+adopcion                 10 filas
+adoptante                10 filas
+animal                   30 filas
+atencion_medica          30 filas
+cirugia                  10 filas
+clinica                  25 filas
+estancia                 10 filas
+gato                     10 filas
+hogar_especie            10 filas
+hogar_temporal           11 filas
+otro                     10 filas
+perro                    10 filas
+persona                  30 filas
+rescate                  30 filas
+rescate_rescatista       10 filas
+rescatista               10 filas
+seguimiento              10 filas
+solicitud_adopcion       10 filas
+tratamiento              10 filas
+vacuna                   12 filas
+vacunacion               10 filas
+veterinario              10 filas
+zona                     30 filas
+Exportadas 23 tablas; 29 FK verificadas. Destino: C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\salida\relax

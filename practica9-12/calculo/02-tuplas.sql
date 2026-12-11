@@ -1,0 +1,5 @@
+-- Responsable: Alejandro
+-- Ejercicio: 1.1
+-- Requisitos: Todos; NOT EXISTS / negación de existencia
+-- Pregunta: TODO
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

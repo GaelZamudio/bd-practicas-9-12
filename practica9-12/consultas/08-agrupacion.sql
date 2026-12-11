@@ -1,0 +1,5 @@
+-- Responsable: Alejandro
+-- Ejercicio: 3.1
+-- Requisitos: GROUP BY y HAVING
+-- Pregunta: TODO
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

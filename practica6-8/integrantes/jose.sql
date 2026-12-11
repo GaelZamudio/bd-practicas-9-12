@@ -1,2 +1,0 @@
--- Trabajo individual — José
--- Base: muestra compartida de HuellaRed.

@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 2.4
+-- Requisitos: INSERT SELECT, UPDATE, DELETE con subconsulta; conteos y conjuntos antes/después; no pérdida ni duplicación
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

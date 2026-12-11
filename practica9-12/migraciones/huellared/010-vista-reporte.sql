@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 2.2
+-- Requisitos: CREATE VIEW con JOIN de al menos tres tablas
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

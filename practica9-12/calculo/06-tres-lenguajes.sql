@@ -1,0 +1,5 @@
+-- Responsable: Alejandro
+-- Ejercicio: 1.3
+-- Requisitos: División heredada y doble NOT EXISTS; mismo divisor y muestra
+-- Pregunta: TODO
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

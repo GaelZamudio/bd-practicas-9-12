@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 2.2
+-- Requisitos: Comprobar reporte, SELECT permitido y tabla denegada con huellared_consulta; UPDATE y restauración
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

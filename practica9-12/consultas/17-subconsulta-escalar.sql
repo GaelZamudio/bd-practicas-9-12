@@ -1,0 +1,5 @@
+-- Responsable: Alejandro
+-- Ejercicio: 3.1
+-- Requisitos: WHERE con subconsulta de una sola fila
+-- Pregunta: TODO
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

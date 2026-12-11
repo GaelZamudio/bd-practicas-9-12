@@ -1,9 +1,4 @@
-# Responsable: Gael
-# Ejercicio: Parte 3: entorno reproducible
-# Qué completar: Mantener este archivo coherente con las rutas, dependencias y el arranque final. Documentar únicamente resultados comprobados.
-
 psycopg[binary]>=3.2,<4
-python-dotenv[cli]>=1,<2
-
-# Selección de 10–30 filas por tabla respetando simultáneamente todas las FK.
+python-dotenv>=1,<2
 scipy>=1.15,<2
+sqlparse>=0.5,<1

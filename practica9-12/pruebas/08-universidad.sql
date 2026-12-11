@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 4.1
+-- Requisitos: Alta, baja, cambio de grupo y experimento d; comprobar conteo correcto tras borrado en cascada
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

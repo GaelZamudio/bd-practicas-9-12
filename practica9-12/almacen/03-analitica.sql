@@ -1,0 +1,5 @@
+-- Responsable: Alejandro
+-- Ejercicio: 3.4
+-- Requisitos: Agrupar por dimensiones, comparar con tablero/artículo; usar función de ventana
+-- Pregunta: TODO
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

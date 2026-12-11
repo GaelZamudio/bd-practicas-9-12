@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 4.2
+-- Requisitos: Caso válido y rechazo esperado; RAISE EXCEPTION si no se rechaza
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

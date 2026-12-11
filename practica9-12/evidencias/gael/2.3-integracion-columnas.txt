@@ -1,0 +1,14 @@
+DROP DATABASE huellared_pruebas_p912
+CREATE DATABASE huellared_pruebas_p912
+PORTABILIDAD: 01-animales-disponibles.sql 75 filas; coinciden
+PORTABILIDAD: 02-hogares-todas-especies.sql 15 filas; coinciden
+PORTABILIDAD: 03-clinicas-sin-atenciones.sql 0 filas; coinciden
+PORTABILIDAD: 04-animales-por-especie.sql 3 filas; coinciden
+PORTABILIDAD: 05-vacunacion-cirugia.sql 102 filas; coinciden
+OK: columna adicional y tablas normalizadas vacías toleradas en copia; original sin cambios.
+PORTABILIDAD: 01-animales-disponibles.sql 75 filas; coinciden
+PORTABILIDAD: 02-hogares-todas-especies.sql 15 filas; coinciden
+PORTABILIDAD: 03-clinicas-sin-atenciones.sql 0 filas; coinciden
+PORTABILIDAD: 04-animales-por-especie.sql 3 filas; coinciden
+PORTABILIDAD: 05-vacunacion-cirugia.sql 102 filas; coinciden
+OK: resultados de salida regenerados desde la base original.

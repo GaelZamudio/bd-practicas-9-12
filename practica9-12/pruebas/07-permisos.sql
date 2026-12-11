@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 4.4
+-- Requisitos: session_user=huellared_app; llamada permitida y escritura directa denegada; capturar insufficient_privilege
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 4.3
+-- Requisitos: Llamadas exitosas y rechazadas de ambos procedimientos; verificar atomicidad
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

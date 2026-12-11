@@ -1,0 +1,5 @@
+-- Responsable: Alejandro
+-- Ejercicio: 3.1
+-- Requisitos: SUM, AVG, MIN, MAX y efecto de NULL
+-- Pregunta: TODO
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

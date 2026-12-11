@@ -1,0 +1,38 @@
+{
+  "postgres": "PostgreSQL 17.11 (Debian 17.11-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "sqlite": "3.45.3",
+  "tablas_operativas": 23,
+  "consultas": [
+    {
+      "archivo": "01-animales-disponibles.sql",
+      "filas": 75,
+      "coinciden": true
+    },
+    {
+      "archivo": "02-hogares-todas-especies.sql",
+      "filas": 15,
+      "coinciden": true
+    },
+    {
+      "archivo": "03-clinicas-sin-atenciones.sql",
+      "filas": 0,
+      "coinciden": true
+    },
+    {
+      "archivo": "04-animales-por-especie.sql",
+      "filas": 3,
+      "coinciden": true
+    },
+    {
+      "archivo": "05-vacunacion-cirugia.sql",
+      "filas": 102,
+      "coinciden": true
+    }
+  ],
+  "rechazos": [
+    "telefono",
+    "enum",
+    "fk",
+    "longitud"
+  ]
+}

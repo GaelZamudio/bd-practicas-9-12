@@ -1,0 +1,5 @@
+-- Responsable: Alejandro
+-- Ejercicio: 3.1
+-- Requisitos: UNION y duplicados
+-- Pregunta: TODO
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

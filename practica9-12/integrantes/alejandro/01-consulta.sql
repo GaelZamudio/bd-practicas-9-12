@@ -1,0 +1,5 @@
+-- Responsable: alejandro
+-- Ejercicio: Individual
+-- Requisitos: Consulta propia distinta de colectivas; debe ser correlacionada
+-- Pregunta: TODO
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.
