@@ -1,5 +1,11 @@
 -- Responsable: Alejandro
 -- Ejercicio: 3.1
 -- Requisitos: Segunda función de ventana y marco explícito
--- Pregunta: TODO
--- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.
+-- Pregunta: ¿Cuántas adopciones hubo cada año y cuántas acumuladas lleva la red?
+SELECT EXTRACT(YEAR FROM fecha_adopcion)::int AS anio,
+       COUNT(*) AS adopciones,
+       SUM(COUNT(*)) OVER (ORDER BY EXTRACT(YEAR FROM fecha_adopcion)
+                           ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS acumuladas
+FROM adopcion
+GROUP BY EXTRACT(YEAR FROM fecha_adopcion)
+ORDER BY anio;
