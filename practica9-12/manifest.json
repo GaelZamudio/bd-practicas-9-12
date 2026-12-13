@@ -190,20 +190,6 @@
       "responsable": "alejandro"
     },
     {
-      "path": "practica9-12/cuestionario/21-30.sql",
-      "base": "universidad",
-      "grupo": "3.2",
-      "numero": 21,
-      "responsable": "alejandro"
-    },
-    {
-      "path": "practica9-12/cuestionario/31-40.sql",
-      "base": "universidad",
-      "grupo": "3.2",
-      "numero": 31,
-      "responsable": "josé"
-    },
-    {
       "path": "practica9-12/almacen/01-analitica.sql",
       "base": "sismos",
       "grupo": "3.4",
@@ -295,6 +281,11 @@
       "rol": "admin"
     },
     {
+      "path": "practica9-12/pruebas/01b-directorio.sql",
+      "base": "huellared",
+      "rol": "consulta"
+    },
+    {
       "path": "practica9-12/pruebas/02-transacciones.sql",
       "base": "huellared",
       "rol": "admin"
@@ -381,8 +372,6 @@
     "vistas.md",
     "transacciones.md",
     "consultas.md",
-    "cuestionario/21-30.md",
-    "cuestionario/31-40.md",
     "almacen.md",
     "disparadores.md",
     "procedimientos.md",

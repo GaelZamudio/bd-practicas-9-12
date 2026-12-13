@@ -200,10 +200,8 @@ def strict_check():
         if not (P/d).exists() or 'TODO' in (P/d).read_text(encoding='utf-8'): missing.append(str(P/d))
     for path in sorted((P/'calculo').glob('*.sql')):
         if pending(str(path.relative_to(ROOT))): missing.append(str(path))
-    for file in ['esquema.sql','datos.sql','cuestionario-5.1.md','experimento-d.md']:
+    for file in ['esquema.sql','datos.sql','experimento-d.md']:
         if not (ROOT/'base/universidad'/file).exists(): missing.append('base/universidad/'+file)
-    for e in MANIFEST['consultas']:
-        if e['grupo']=='3.2' and not pending(e['path']) and len(statements(read(e['path'])))!=10: missing.append(e['path']+': deben ser 10 consultas')
     for i in range(1,6):
         if not list((P/'evidencias/alejandro').glob(f'1.1-consulta-{i:02}.*')): missing.append(f'Captura RelaX 1.1-consulta-{i:02}')
     for name in ['5-ci-fallo','5-ci-exito']:
@@ -223,9 +221,6 @@ def duplicates(fail=False):
     if dup and fail: raise ValueError('Consultas repetidas')
 
 def assemble():
-    for ext in ['sql','md']:
-        header='-- Generado desde cuestionario/; editar los originales.\n' if ext=='sql' else '# Cuestionario 21–40\n\nGenerado desde las dos contribuciones.\n'
-        (P/f'cuestionario-21-40.{ext}').write_text(header+'\n'.join((P/f'cuestionario/{x}.{ext}').read_text(encoding='utf-8') for x in ['21-30','31-40']),encoding='utf-8')
     doc=(P/'consultas.md').read_text(encoding='utf-8')
     for e in MANIFEST['consultas']:
         if e['grupo']!='3.1' or pending(e['path']): continue
@@ -261,6 +256,9 @@ def main():
         smoke()
         import portar, medir
         portar.main(); medir.main()
+        for path in sorted((P/'calculo').glob('*.sql')):
+            relative=path.relative_to(ROOT).as_posix()
+            if not pending(relative): query({'path':relative,'base':'huellared'},sample=True)
         queries(strict=strict); tests(strict=strict)
         import probar_infraestructura
         probar_infraestructura.main()
