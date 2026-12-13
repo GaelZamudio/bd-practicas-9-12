@@ -1,0 +1,88 @@
+ERROR: ENTREGA INCOMPLETA:
+practica9-12/consultas/01-proyeccion.sql
+practica9-12/consultas/02-duplicados-orden.sql
+practica9-12/consultas/03-condiciones-like.sql
+practica9-12/consultas/04-condiciones-between.sql
+practica9-12/consultas/05-condiciones-in-null.sql
+practica9-12/consultas/06-agregados-conteo.sql
+practica9-12/consultas/07-agregados-medidas.sql
+practica9-12/consultas/08-agrupacion.sql
+practica9-12/consultas/09-agrupacion-filtro.sql
+practica9-12/consultas/10-agrupacion-compuesta.sql
+practica9-12/consultas/11-reunion-interna.sql
+practica9-12/consultas/12-reunion-externa.sql
+practica9-12/consultas/13-autorreunion.sql
+practica9-12/consultas/14-reunion-multiple.sql
+practica9-12/consultas/15-conjuntos-union.sql
+practica9-12/consultas/16-conjuntos-interseccion.sql
+practica9-12/consultas/17-subconsulta-escalar.sql
+practica9-12/consultas/18-subconsulta-in.sql
+practica9-12/consultas/19-subconsulta-any-all.sql
+practica9-12/consultas/20-derivada.sql
+practica9-12/consultas/21-derivada-agregada.sql
+practica9-12/consultas/22-correlacion-exists.sql
+practica9-12/consultas/23-correlacion-not-exists.sql
+practica9-12/consultas/24-correlacion-todos.sql
+practica9-12/consultas/25-cte.sql
+practica9-12/consultas/26-ventana-ranking.sql
+practica9-12/consultas/27-ventana-acumulado.sql
+practica9-12/cuestionario/21-30.sql
+practica9-12/cuestionario/31-40.sql
+practica9-12/almacen/01-analitica.sql
+practica9-12/almacen/02-analitica.sql
+practica9-12/almacen/03-analitica.sql
+practica9-12/integrantes/alejandro/01-consulta.sql
+practica9-12/integrantes/alejandro/02-consulta.sql
+practica9-12/integrantes/alejandro/03-consulta.sql
+practica9-12/integrantes/jose/01-consulta.sql
+practica9-12/integrantes/jose/02-consulta.sql
+practica9-12/integrantes/jose/03-consulta.sql
+practica9-12/migraciones/huellared/010-vista-reporte.sql
+practica9-12/migraciones/huellared/011-vista-seguridad.sql
+practica9-12/migraciones/huellared/012-vista-actualizable.sql
+practica9-12/migraciones/huellared/020-historico.sql
+practica9-12/migraciones/huellared/030-trigger-validacion.sql
+practica9-12/migraciones/huellared/031-trigger-auditoria.sql
+practica9-12/migraciones/huellared/032-trigger-derivado.sql
+practica9-12/migraciones/huellared/040-procedimiento-1.sql
+practica9-12/migraciones/huellared/041-procedimiento-2.sql
+practica9-12/migraciones/huellared/050-permisos.sql
+practica9-12/migraciones/universidad/010-inscritos.sql
+practica9-12/pruebas/01-vistas.sql
+practica9-12/pruebas/02-transacciones.sql
+practica9-12/pruebas/03-validacion.sql
+practica9-12/pruebas/04-auditoria.sql
+practica9-12/pruebas/05-derivado.sql
+practica9-12/pruebas/06-procedimientos.sql
+practica9-12/pruebas/07-permisos.sql
+practica9-12/pruebas/08-universidad.sql
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\calculo.md
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\vistas.md
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\transacciones.md
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\consultas.md
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\cuestionario\21-30.md
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\cuestionario\31-40.md
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\almacen.md
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\disparadores.md
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\procedimientos.md
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\permisos.md
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\integrantes\gael.md
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\integrantes\alejandro.md
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\integrantes\jose.md
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\calculo\01-tuplas.sql
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\calculo\02-tuplas.sql
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\calculo\03-tuplas.sql
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\calculo\04-tuplas.sql
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\calculo\05-tuplas.sql
+C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\practica9-12\calculo\06-tres-lenguajes.sql
+base/universidad/esquema.sql
+base/universidad/datos.sql
+base/universidad/cuestionario-5.1.md
+base/universidad/experimento-d.md
+Captura RelaX 1.1-consulta-01
+Captura RelaX 1.1-consulta-02
+Captura RelaX 1.1-consulta-03
+Captura RelaX 1.1-consulta-04
+Captura RelaX 1.1-consulta-05
+Evidencia 5-ci-fallo
+Evidencia 5-ci-exito

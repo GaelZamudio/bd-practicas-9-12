@@ -28,22 +28,19 @@ Abrir una sesión **nueva** del Query Tool de pgAdmin en HuellaRed, con un usuar
 
 El archivo no modifica public. Las tablas temporales desaparecen al cerrar la conexión; para volver a cargarlo se abre una sesión nueva. Las columnas usan los mismos tipos representados en RelaX. Para comparar álgebra de conjuntos con SQL, tratar los duplicados deliberadamente (por ejemplo SELECT DISTINCT en proyecciones) y no asumir que ambos ordenan el resultado igual. La igualdad del resultado de cada consulta debe comprobarse en 2.2 o en el trabajo individual.
 
-## Regenerar
+## Regenerar en prácticas 9–12
 
-El comando completo de la Parte 3 es:
+Con HuellaRed preparada:
 
-```powershell
-docker compose run --build --rm consultas
+```sh
+docker compose run --rm tareas relax
 ```
 
-Prepara las bases, ejecuta las consultas y exporta el grupo desde PostgreSQL a `salida/relax/`. El grupo versionado de esta carpeta se conserva para que las consultas y capturas sigan usando la misma muestra. El resultado informa si la selección regenerada coincide con la versionada. No reemplazar la muestra compartida sin actualizar conjuntamente comparaciones y evidencias.
-
-Con la base ya preparada, para exportar únicamente el grupo:
-
-```powershell
-docker compose run --rm --no-deps consultas python practica6-8/relax/exportar-grupo.py --destino /app/salida/relax
-```
-
+Exporta a salida/relax sin sobrescribir grupo.txt ni muestra.sql versionados. El grupo original
+permite comenzar 1.1–1.3 inmediatamente. Para TRC usar la pestaña correspondiente y variables
+atadas a relaciones; universal mediante doble negación. Cambiar la muestra exige actualizar
+ambos archivos y repetir comparaciones. Solo se exportan las 23 tablas operativas heredadas,
+no las nuevas tablas auxiliares de auditoría o histórico.
 
 ## Selección y representación
 
@@ -64,10 +61,9 @@ RelaX no tiene un tipo timestamp en sus tablas inline. Para operaciones sobre fe
 
 Formato contrastado con el [repositorio oficial](https://github.com/dbis-uibk/relax) y su [gramática de grupos y relaciones](https://github.com/dbis-uibk/relax/blob/development/src/db/parser/grammar_ra.pegjs).
 
-## Validación
+## Procedencia
 
-El 20 de noviembre de 2026 se generó la muestra desde la copia aislada huellared_revision (PostgreSQL 18.6), poblada con el generador heredado: 23 tablas, 348 filas en total, todas entre 10 y 30 y las 29 FK conservadas. La base operativa no fue modificada por el exportador.
-
-La gramática oficial de RelaX aceptó el grupo. Se comparó cada valor de sus 23 relaciones con las tablas temporales creadas por muestra.sql en PostgreSQL: igualdad completa, incluidos NULL, fechas, booleanos y textos. Se verificaron nuevamente las 29 FK sobre esas tablas temporales, así como el rechazo de una tabla con menos de diez filas y de textos no representables sin transformación. Las claves compuestas y la FK recursiva están incluidas.
-
-Compose valida como configuración. Falta confirmar la ejecución integrada con PostgreSQL 17 en Docker; la prueba anterior no se presenta como ejecución del contenedor. Los conteos vigentes de cualquier regeneración posterior están en resumen.json. La carga visual en el editor puede hacerse siguiendo los pasos anteriores.
+Grupo heredado de la práctica 6–8, verificado entonces con el parser oficial. La huella y los
+conteos del grupo original están en resumen.json. Las verificaciones del entorno actual se
+documentan en ../../practica9-12/verificacion.md. Los archivos de cada regeneración incluyen
+su propia huella y conteos; no asumir que otra muestra válida contiene las mismas filas.

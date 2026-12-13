@@ -1,0 +1,16 @@
+OK: se rechaza reconstruir la base de prácticas anteriores
+OK: las consultas rechazan escrituras
+DROP DATABASE huellared_pruebas_p912
+CREATE DATABASE huellared_pruebas_p912
+Prueba: C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\salida\autopruebas\falla.sql identidad: ('huellared_admin', 'huellared_admin')
+OK: una aserción fallida se propaga al llamador
+DROP DATABASE huellared_pruebas_p912
+CREATE DATABASE huellared_pruebas_p912
+Prueba: C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\salida\autopruebas\aislamiento.sql identidad: ('huellared_admin', 'huellared_admin')
+PRUEBA APROBADA: C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\salida\autopruebas\aislamiento.sql
+Pruebas implementadas ejecutadas: 1
+OK: prueba ejecutada en copia, cambios revertidos y original intacto
+OK: consulta individual 1 coincide con comprobación independiente (24 filas)
+OK: consulta individual 2 coincide con comprobación independiente (25 filas)
+OK: consulta individual 3 coincide con comprobación independiente (10 filas)
+AUTOPRUEBAS DEL EJECUTOR: aprobadas (no sustituyen los ejercicios de José)

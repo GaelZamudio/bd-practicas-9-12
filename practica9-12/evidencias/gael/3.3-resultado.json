@@ -1,0 +1,35 @@
+{
+  "version": "PostgreSQL 17.11 (Debian 17.11-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "filas": 100000,
+  "antes_ms": 4.169,
+  "despues_ms": 0.123,
+  "factor_antes_sobre_despues": 33.89430894308943,
+  "operadores_antes": [
+    "Seq Scan"
+  ],
+  "operadores_despues": [
+    "Bitmap Heap Scan",
+    "Bitmap Index Scan"
+  ],
+  "operadores_sin_aprovechar": [
+    "Aggregate",
+    "Seq Scan"
+  ],
+  "indice_bytes": 704512,
+  "insercion_ms": {
+    "sin": [
+      182.057,
+      189.43,
+      182.779
+    ],
+    "con": [
+      323.412,
+      280.638,
+      285.505
+    ]
+  },
+  "insercion_mediana_ms": {
+    "sin": 182.779,
+    "con": 285.505
+  }
+}

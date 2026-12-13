@@ -1,0 +1,20 @@
+RECONSTRUCCIÓN 1 2026-12-06T02:16:42.582857+00:00
+DROP DATABASE sismos_p912
+CREATE DATABASE sismos_p912
+Sismos: aplicado 00-datawarehouse_tables.sql
+Sismos: aplicado 01-dim_zonas.sql
+Sismos: aplicado 02-dim_tiempo.sql
+Sismos: aplicado 03-dim_sismos.sql
+Sismos: aplicado 04-dim_economia.sql
+Sismos: aplicado 05-fact_impacto_sismos_imputed.sql
+Sismos: dim_zonas = 32 filas
+Sismos: dim_tiempo = 319592 filas
+Sismos: dim_sismos = 319592 filas
+Sismos: dim_economia = 32 filas
+Sismos: fact_impacto_sismos_imputed = 196576 filas
+Sismos: carga confirmada.
+public.dim_economia                                 32 filas
+public.dim_sismos                               319592 filas
+public.dim_tiempo                               319592 filas
+public.dim_zonas                                    32 filas
+public.fact_impacto_sismos_imputed              196576 filas

@@ -1,58 +1,39 @@
-# Responsable: Gael
-# Ejercicio: Parte 3: entorno reproducible
-
-name: huellared-p678
+name: bd-practicas-9-12
 services:
   postgres:
     image: postgres:17
     environment:
-      POSTGRES_DB: ${POSTGRES_DB:-huellared}
-      POSTGRES_USER: ${POSTGRES_USER:-postgres}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-p678_postgres_demo}
+      POSTGRES_DB: postgres
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-p912_postgres_demo}
     ports:
-      - "127.0.0.1:${POSTGRES_PORT:-5434}:5432"
+      - "127.0.0.1:${POSTGRES_PORT:-5435}:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
+      - ./docker/cluster.sql:/docker-entrypoint-initdb.d/00-cluster.sql:ro
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      test: ["CMD-SHELL", "pg_isready -U postgres -d postgres"]
       interval: 2s
       timeout: 5s
-      retries: 30
-      start_period: 10s
+      retries: 40
     restart: unless-stopped
-  inicializar:
-    image: huellared-p678-tareas
+  tareas:
     build: .
     environment:
-      SISMOS_DB: ${SISMOS_DB:-sismos}
       PGHOST: postgres
       POSTGRES_PORT: "5432"
-      POSTGRES_DB: ${POSTGRES_DB:-huellared}
-      POSTGRES_USER: ${POSTGRES_USER:-postgres}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-p678_postgres_demo}
-      HUELLARED_APP_PASSWORD: ${HUELLARED_APP_PASSWORD:-p678_app_demo}
-      HUELLARED_CONSULTA_PASSWORD: ${HUELLARED_CONSULTA_PASSWORD:-p678_consulta_demo}
-      HUELLARED_ADMIN_PASSWORD: ${HUELLARED_ADMIN_PASSWORD:-p678_admin_demo}
-    command: ["python", "docker/preparar_base.py"]
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-p912_postgres_demo}
+      POSTGRES_DB: huellared_p912
+      SISMOS_DB: sismos_p912
+      HUELLARED_APP_PASSWORD: ${HUELLARED_APP_PASSWORD:-p912_app_demo}
+      HUELLARED_CONSULTA_PASSWORD: ${HUELLARED_CONSULTA_PASSWORD:-p912_consulta_demo}
+      HUELLARED_ADMIN_PASSWORD: ${HUELLARED_ADMIN_PASSWORD:-p912_admin_demo}
+    volumes:
+      - .:/app
     depends_on:
       postgres:
         condition: service_healthy
-    restart: "no"
-  consultas:
-    image: huellared-p678-tareas
-    build: .
-    environment:
-      PGHOST: postgres
-      POSTGRES_PORT: "5432"
-      POSTGRES_DB: ${POSTGRES_DB:-huellared}
-      SISMOS_DB: ${SISMOS_DB:-sismos}
-      HUELLARED_CONSULTA_PASSWORD: ${HUELLARED_CONSULTA_PASSWORD:-p678_consulta_demo}
-    volumes:
-      - ./salida:/app/salida
-    command: ["python", "docker/ejecutar_consultas.py"]
-    depends_on:
-      inicializar:
-        condition: service_completed_successfully
     restart: "no"
 volumes:
   postgres_data:

@@ -1,0 +1,86 @@
+TOTAL                     7205        7205            0           0
+003: origen=420, reconstruidas=420, diferencias=0; reunión sin pérdida verificada
+Aplicada: practica9-12/migraciones/huellared/010-vista-reporte.sql
+Aplicada: practica9-12/migraciones/huellared/011-vista-seguridad.sql
+Aplicada: practica9-12/migraciones/huellared/012-vista-actualizable.sql
+Aplicada: practica9-12/migraciones/huellared/020-historico.sql
+Aplicada: practica9-12/migraciones/huellared/030-trigger-validacion.sql
+Aplicada: practica9-12/migraciones/huellared/031-trigger-auditoria.sql
+Aplicada: practica9-12/migraciones/huellared/032-trigger-derivado.sql
+Aplicada: practica9-12/migraciones/huellared/040-procedimiento-1.sql
+Aplicada: practica9-12/migraciones/huellared/041-procedimiento-2.sql
+Aplicada: practica9-12/migraciones/huellared/050-permisos.sql
+PENDIENTE: recursos oficiales de universidad_avanzada
+PRUEBA BASE: 480 animales; división coincide con comprobación independiente; 15 hogares
+PORTABILIDAD: 01-animales-disponibles.sql 75 filas; coinciden
+PORTABILIDAD: 02-hogares-todas-especies.sql 15 filas; coinciden
+PORTABILIDAD: 03-clinicas-sin-atenciones.sql 0 filas; coinciden
+PORTABILIDAD: 04-animales-por-especie.sql 3 filas; coinciden
+PORTABILIDAD: 05-vacunacion-cirugia.sql 102 filas; coinciden
+Filas: 10
+Filas: 5
+Filas: 3
+Filas: 2
+Filas: 6
+Filas: 1
+Filas: 9
+Filas: 75
+Filas: 44
+Filas: 91
+Filas: 34
+Filas: 1
+Filas: 1
+Filas: 4
+Filas: 6
+Filas: 8
+Filas: 9
+Filas: 60
+Filas: 14
+Filas: 19
+Filas: 134
+Filas: 20
+Filas: 2
+Filas: 43
+Filas: 1
+Filas: 3
+Filas: 3
+Filas: 12
+Filas: 89
+Filas: 4
+Filas: 7
+Filas: 12
+Filas: 4
+Filas: 10
+Filas: 8
+Filas: 12
+Filas: 24
+Filas: 25
+Filas: 10
+Filas: 15
+Filas: 3
+Filas: 35
+Filas: 177
+Filas: 6
+Filas: 10
+Consultas: 39 archivos ejecutados; 0 pendientes
+PRUEBA APROBADA: practica9-12/pruebas/01-vistas.sql
+PRUEBA APROBADA: practica9-12/pruebas/01b-directorio.sql
+PRUEBA APROBADA: practica9-12/pruebas/02-transacciones.sql
+PRUEBA APROBADA: practica9-12/pruebas/03-validacion.sql
+PRUEBA APROBADA: practica9-12/pruebas/04-auditoria.sql
+PRUEBA APROBADA: practica9-12/pruebas/05-derivado.sql
+PRUEBA APROBADA: practica9-12/pruebas/06-procedimientos.sql
+PRUEBA APROBADA: practica9-12/pruebas/07-permisos.sql
+PENDIENTE: practica9-12/pruebas/08-universidad.sql
+Pruebas implementadas ejecutadas: 8
+OK: se rechaza reconstruir la base de prácticas anteriores
+OK: las consultas rechazan escrituras
+OK: una aserción fallida se propaga al llamador
+PRUEBA APROBADA: C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\salida\autopruebas\aislamiento.sql
+Pruebas implementadas ejecutadas: 1
+OK: prueba ejecutada en copia, cambios revertidos y original intacto
+OK: consulta individual 1 coincide con comprobación independiente (24 filas)
+OK: consulta individual 2 coincide con comprobación independiente (25 filas)
+OK: consulta individual 3 coincide con comprobación independiente (10 filas)
+AUTOPRUEBAS DEL EJECUTOR: aprobadas (no sustituyen los ejercicios de José)
+FIN: desarrollo (plantillas pendientes no cuentan como pruebas aprobadas)

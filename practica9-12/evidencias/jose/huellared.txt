@@ -1,0 +1,37 @@
+Prueba: practica9-12/pruebas/01-vistas.sql identidad: ('huellared_admin', 'huellared_admin')
+PRUEBA APROBADA: practica9-12/pruebas/01-vistas.sql
+DROP DATABASE huellared_pruebas_p912
+CREATE DATABASE huellared_pruebas_p912
+Prueba: practica9-12/pruebas/01b-directorio.sql identidad: ('huellared_consulta', 'huellared_consulta')
+PRUEBA APROBADA: practica9-12/pruebas/01b-directorio.sql
+DROP DATABASE huellared_pruebas_p912
+CREATE DATABASE huellared_pruebas_p912
+Prueba: practica9-12/pruebas/02-transacciones.sql identidad: ('huellared_admin', 'huellared_admin')
+Filas archivadas y retiradas: 57; sin diferencias ni duplicados
+PRUEBA APROBADA: practica9-12/pruebas/02-transacciones.sql
+DROP DATABASE huellared_pruebas_p912
+CREATE DATABASE huellared_pruebas_p912
+Prueba: practica9-12/pruebas/03-validacion.sql identidad: ('huellared_admin', 'huellared_admin')
+PRUEBA APROBADA: practica9-12/pruebas/03-validacion.sql
+DROP DATABASE huellared_pruebas_p912
+CREATE DATABASE huellared_pruebas_p912
+Prueba: practica9-12/pruebas/04-auditoria.sql identidad: ('huellared_admin', 'huellared_admin')
+PRUEBA APROBADA: practica9-12/pruebas/04-auditoria.sql
+DROP DATABASE huellared_pruebas_p912
+CREATE DATABASE huellared_pruebas_p912
+Prueba: practica9-12/pruebas/05-derivado.sql identidad: ('huellared_admin', 'huellared_admin')
+PRUEBA APROBADA: practica9-12/pruebas/05-derivado.sql
+DROP DATABASE huellared_pruebas_p912
+CREATE DATABASE huellared_pruebas_p912
+Prueba: practica9-12/pruebas/06-procedimientos.sql identidad: ('huellared_admin', 'huellared_admin')
+adopción antes: 0
+adopción después: 1
+adopción tras rechazo: 1
+cierre antes: 1
+cierre después: 0
+cierre tras rechazo: 0
+PRUEBA APROBADA: practica9-12/pruebas/06-procedimientos.sql
+DROP DATABASE huellared_pruebas_p912
+CREATE DATABASE huellared_pruebas_p912
+Prueba: practica9-12/pruebas/07-permisos.sql identidad: ('huellared_app', 'huellared_app')
+PRUEBA APROBADA: practica9-12/pruebas/07-permisos.sql

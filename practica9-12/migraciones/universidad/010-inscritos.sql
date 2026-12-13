@@ -1,0 +1,4 @@
+-- Responsable: José
+-- Ejercicio: 4.1
+-- Requisitos: Recalcular grupos.inscritos, triggers INSERT DELETE UPDATE grupo; solo copia experimental
+-- TODO: implementar y verificar con datos reales. No es una ejecución aprobada.

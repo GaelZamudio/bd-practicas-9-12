@@ -1,0 +1,75 @@
+RECONSTRUCCIÓN 2 2026-12-06T02:16:05.281436+00:00
+DROP DATABASE huellared_p912
+CREATE DATABASE huellared_p912
+Aplicado: base/huellared/esquema.sql
+Aplicado: base/huellared/migraciones/001-dominios.sql
+Roles, usuarios y permisos configurados; transacción confirmada.
+Preparación terminada. Puede comenzar la carga con huellared_app.
+CSV generados en C:\Users\Gael\OneDrive\Escritorio\bd-practicas-9-12\base\huellared\datos\generados (7205 renglones).
+Carga: current_user=huellared_app, session_user=huellared_app
+
+Cuentas de la carga:
+tabla                   leídos  insertados  ya existían  rechazados
+zona                        94          94            0           0
+persona                    420         420            0           0
+rescatista                  90          90            0           0
+adoptante                  260         260            0           0
+veterinario                 25          25            0           0
+hogar_temporal              60          60            0           0
+hogar_especie              102         102            0           0
+clinica                     25          25            0           0
+vacuna                      12          12            0           0
+rescate                    420         420            0           0
+animal                     480         480            0           0
+perro                      240         240            0           0
+gato                       187         187            0           0
+otro                        53          53            0           0
+rescate_rescatista         742         742            0           0
+estancia                   247         247            0           0
+solicitud_adopcion         399         399            0           0
+adopcion                   294         294            0           0
+seguimiento                449         449            0           0
+atencion_medica           1609        1609            0           0
+vacunacion                 479         479            0           0
+cirugia                    178         178            0           0
+tratamiento                340         340            0           0
+TOTAL                     7205        7205            0           0
+
+COMMIT: carga confirmada en 0.39 s.
+002: relación desnormalizada poblada con 420 rescates
+003: origen=420, reconstruidas=420, diferencias=0; reunión sin pérdida verificada
+PENDIENTE: practica9-12/migraciones/huellared/010-vista-reporte.sql
+PENDIENTE: practica9-12/migraciones/huellared/011-vista-seguridad.sql
+PENDIENTE: practica9-12/migraciones/huellared/012-vista-actualizable.sql
+PENDIENTE: practica9-12/migraciones/huellared/020-historico.sql
+PENDIENTE: practica9-12/migraciones/huellared/030-trigger-validacion.sql
+PENDIENTE: practica9-12/migraciones/huellared/031-trigger-auditoria.sql
+PENDIENTE: practica9-12/migraciones/huellared/032-trigger-derivado.sql
+PENDIENTE: practica9-12/migraciones/huellared/040-procedimiento-1.sql
+PENDIENTE: practica9-12/migraciones/huellared/041-procedimiento-2.sql
+PENDIENTE: practica9-12/migraciones/huellared/050-permisos.sql
+normalizacion.rescate                              420 filas
+normalizacion.zona                                  92 filas
+public.adopcion                                    294 filas
+public.adoptante                                   260 filas
+public.animal                                      480 filas
+public.atencion_medica                            1609 filas
+public.cirugia                                     178 filas
+public.clinica                                      25 filas
+public.estancia                                    247 filas
+public.gato                                        187 filas
+public.hogar_especie                               102 filas
+public.hogar_temporal                               60 filas
+public.otro                                         53 filas
+public.perro                                       240 filas
+public.persona                                     420 filas
+public.rescate                                     420 filas
+public.rescate_rescatista                          742 filas
+public.rescatista                                   90 filas
+public.seguimiento                                 449 filas
+public.solicitud_adopcion                          399 filas
+public.tratamiento                                 340 filas
+public.vacuna                                       12 filas
+public.vacunacion                                  479 filas
+public.veterinario                                  25 filas
+public.zona                                         94 filas
