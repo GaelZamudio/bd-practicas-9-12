@@ -42,22 +42,18 @@ En una copia se añadió una columna a animal y se vaciaron las tablas de normal
 las cinco comparaciones siguieron coincidiendo. La base original permaneció sin cambios
 y los resultados de salida se regeneraron desde ella; [prueba de integración](evidencias/gael/2.3-integracion-columnas.txt).
 
-## Integración por completar
+## Integración del 12 de diciembre
 
-Alejandro y José tienen plantillas, instrucciones y entornos preparados; sus soluciones no
-han sido implementadas en esta preparación. Gael debe completar la explicación personal
-de un disparador cuando exista la implementación del equipo y revisar sus resultados.
+[Resumen de la ejecución](evidencias/gael/5-integracion.txt). Con PostgreSQL 17 en Docker y el ejecutor local se reconstruyeron HuellaRed y sismos. Se ejecutaron las seis consultas de cálculo sobre la muestra, las 27 colectivas, tres analíticas y nueve individuales. Las [ocho pruebas de HuellaRed](evidencias/jose/huellared.txt) y las autopruebas terminaron correctamente. La ejecución de desarrollo omite Universidad cuando no se dispone de sus archivos oficiales. El ejercicio 4.1 requiere el esquema, los datos y el experimento d.
 
-Recursos externos no recibidos: esquema/datos universidad_avanzada revisados 2027-1,
-cuestionario de práctica 5.1 preguntas 21–40 y experimento d (afectan 3.2 y 4.1).
-No se dispone del laboratorio 09-comparacion-gestores; se eligió SQLite entre los gestores
-enumerados por el PDF. La referencia del artículo/tablero de sismos está conservada; comparar
-sus cifras corresponde al 3.4 de Alejandro.
+## Integración continua
 
-Workflow creado pero todavía sin publicación ni ejecución remota. Faltan evidencias auténticas
-de PR fallido y aprobado, revisión por otro integrante y fusión final. Ningún resultado local
-se presenta como resultado de GitHub Actions. El modo entrega permanece bloqueado mientras
-falten implementaciones obligatorias.
+| PR | Resultado | Registro |
+|---|---|---|
+| [#1](https://github.com/GaelZamudio/bd-practicas-9-12/pull/1) | Falló la validación estricta por entregables incompletos | [Actions](https://github.com/GaelZamudio/bd-practicas-9-12/actions/runs/48702355915) |
+| [#2](https://github.com/GaelZamudio/bd-practicas-9-12/pull/2) | Pasó el flujo de desarrollo de Alejandro | [Actions](https://github.com/GaelZamudio/bd-practicas-9-12/actions/runs/48716635009) |
+
+Estas ejecuciones corresponden a las ramas de los PR antes de la integración local.
 
 ## Comprobaciones finales
 
