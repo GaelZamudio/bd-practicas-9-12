@@ -145,7 +145,7 @@ Filas: 75
 
 <!-- resultado:02:fin -->
 
-Comprobación manual del resultado: Salen 75 animales disponibles: 42 perros, 28 gatos y 5 de otra especie, los mismos que da la consulta 10 al agrupar por especie y estado. Dentro de cada especie primero van las fechas más recientes y al final las fechas NULL.
+Comprobación manual del resultado: Salen 75 animales disponibles: 42 perros, 28 gatos y 5 de otra especie, antes de aplicar el umbral de la consulta 10. Dentro de cada especie primero van las fechas más recientes y al final las fechas NULL.
 
 Evidencia adicional: reporte del ejecutor en `salida/consultas/` (CSV y MD).
 
@@ -601,7 +601,7 @@ Filas: 8
 
 <!-- resultado:10:fin -->
 
-Comprobación manual del resultado: Al sumar los disponibles de cada especie (42 + 28 + 5) salen los 75 de la consulta 02. Las combinaciones con menos de 20 animales no aparecen por el HAVING.
+Comprobación manual del resultado: De los 75 disponibles de la consulta 02, se muestran 42 perros y 28 gatos. Los otros 5 no alcanzan el umbral. Las combinaciones con menos de 20 animales no aparecen por el HAVING.
 
 Evidencia adicional: reporte del ejecutor en `salida/consultas/` (CSV y MD).
 
