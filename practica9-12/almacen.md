@@ -83,7 +83,7 @@ Resultado: **8 filas**.
 
 Fuente y comparación: la nota del SSN sobre 2017 dice que Oaxaca concentró casi la mitad de los epicentros del año por las réplicas del sismo de 8.2. El almacén da **49.7 %** para Oaxaca, lo que coincide.
 
-Diferencias: el 28.1 % de los sismos no tiene estado (`nombre_estado` vacío), porque su epicentro quedó en el mar o fuera del país; la consulta los muestra en una fila aparte en vez de ocultarlos. Si se quitaran, Oaxaca pasaría a ser cerca del 69 % de los sismos con estado, así que el porcentaje depende de qué se toma como total.
+Diferencias: el 28.1 % de los sismos no tiene estado (`nombre_estado` vacío), sin que este campo permita determinar la causa; la consulta los muestra en una fila aparte en vez de ocultarlos. Si se quitaran, Oaxaca pasaría a ser cerca del 69 % de los sismos con estado, así que el porcentaje depende de qué se toma como total.
 
 ## 3 — Pregunta, dimensiones, SQL, resultado, fuente, comparación y diferencias
 
@@ -132,3 +132,23 @@ Fuentes consultadas para comparar:
 - [ADN40 — ¿Cuál ha sido el año con más sismos en México desde 2017?](https://www.adn40.mx/ciencia/cual-ha-sido-el-ano-con-mas-sismos-en-mexico-desde-el-19-septiembre-de-2017-hasta-hoy/)
 - [Eje Central — México registró más de 26 mil sismos en 2017](https://www.ejecentral.com.mx/mexico-registro-mas-de-26-mil-sismos-en-2017)
 - [ADN40 — Se registraron más de 5 mil sismos en septiembre](https://www.adn40.mx/noticia/mexico/notas/2017-10-29-11-10/se-registraron-mas-de-5-mil-sismos-en-septiembre/)
+
+## Contraste con el tablero del proyecto asignado
+
+Se reprodujo en PostgreSQL la [consulta del tablero](https://github.com/GaelZamudio/Seismic-Data-Visualization-System/blob/8569667cf4f46fab640dba3f82a7b324ca7efaf7/src/datos_sismicos.php#L207-L247) sin umbral de magnitud. Las tres consultas anteriores emparejan los identificadores de tiempo y sismo como supuesto del catálogo. La tabla de hechos confirma esa igualdad solo para sus propias filas. El tablero exige que exista un hecho asociado y usa su clave de tiempo.
+
+| Indicador | Catálogo | Consulta del tablero |
+|---|---:|---:|
+| Eventos de 2017 | 26,563 | 18,595 |
+| Oaxaca en 2017 | 13,213 (49.7 %) | 13,213 (71.1 %) |
+| Septiembre de 2017 | 5,845 | 3,479 |
+
+El total nacional se reduce en 7,968 eventos al exigir hechos. Oaxaca mantiene el mismo conteo y aumenta su proporción porque cambia el denominador. En septiembre quedan fuera 2,366 eventos. El tablero agrupa por la entidad de la dimensión de zonas, mientras el catálogo utiliza el nombre del estado del sismo.
+
+```sql
+SELECT t.anio, t.mes, z.nom_ent, count(*) AS eventos
+FROM dim_sismos s JOIN fact_impacto_sismos_imputed f USING (id_sismo)
+JOIN dim_tiempo t USING (id_tiempo) JOIN dim_zonas z USING (id_zonas)
+WHERE t.anio = 2017
+GROUP BY GROUPING SETS ((t.anio), (t.anio,t.mes), (t.anio,z.nom_ent));
+```
