@@ -19,7 +19,7 @@ El remoto anterior tiene push deshabilitado. No fusionar practica9-12 a master a
 - [x] Revisar resultados de dos reconstrucciones y comparación entre gestores.
 - [x] Conservar mediciones y planes reales de rendimiento.
 - [ ] Incorporar universidad_avanzada y cuestionario/experimento d oficiales cuando se reciban.
-- [ ] Obtener evidencia real de CI fallido y aprobado mediante PR.
+- [x] Obtener evidencia real de CI fallido y aprobado mediante PR.
 - [ ] Explicar personalmente uno de los disparadores integrados.
 - [ ] Validar entrega estricta, revisar aportaciones y obtener revisión de otro integrante.
 ## Inicio y entrega
@@ -39,7 +39,7 @@ PR personal hacia practica9-12; nunca directamente a master. Revisar los resulta
    Las rutas existentes del manifiesto se ejecutan automáticamente al implementar las plantillas;
    solo registrar rutas nuevas si se acuerdan archivos adicionales.
 3. Completar la explicación del disparador en integrantes/gael.md sobre la implementación real.
-4. Conservar las capturas auténticas de Actions en evidencias/gael/5-ci-fallo.png y 5-ci-exito.png,
+4. Conservar los registros auténticos de Actions en evidencias/gael/5-ci-fallo.json y 5-ci-exito.json,
    con las URLs de las ejecuciones en verificacion.md.
 5. Con las contribuciones integradas, ejecutar desde la raíz:
 
@@ -50,7 +50,7 @@ docker compose run --rm tareas validar
 docker compose run --rm tareas entrega
 ```
 
-`documentar` reúne el cuestionario e incorpora los resultados ejecutados en consultas.md;
+`documentar` incorpora los resultados ejecutados en consultas.md;
 revisar los cambios antes de confirmarlos. `validar` comprueba los entregables sin reconstruir.
 `entrega` reconstruye y ejecuta el conjunto con exigencias estrictas. Un fallo debe corregirse,
 no omitirse. Los resultados quedan en salida/; las evidencias seleccionadas se conservan en evidencias/.

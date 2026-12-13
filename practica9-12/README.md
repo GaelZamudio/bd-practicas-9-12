@@ -8,7 +8,6 @@
 | 2.3 Portabilidad | Gael | [portabilidad.md](portabilidad.md) |
 | 2.4 Transacciones | José | [transacciones.md](transacciones.md) |
 | 3.1 Consultas | Alejandro | [consultas.md](consultas.md) |
-| 3.2 Cuestionario | Alejandro 21–30 / José 31–40 | [cuestionario-21-40.md](cuestionario-21-40.md) |
 | 3.3 Rendimiento | Gael | [rendimiento.md](rendimiento.md) |
 | 3.4 Almacén | Alejandro | [almacen.md](almacen.md) |
 | 4.1–4.2 Disparadores | José | [disparadores.md](disparadores.md) |

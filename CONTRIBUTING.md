@@ -47,7 +47,7 @@ Todo está dentro de practica9-12 salvo infraestructura. Leer la guía personal:
 [José](practica9-12/instrucciones/jose.md).
 
 No modificar base/, el grupo RelaX, scripts compartidos, manifest.json, README o CONTRIBUTING
-sin coordinación. No editar los documentos finales cuestionario-21-40.*: son generados.
+sin coordinación.
 Las referencias del esquema contienen tipos, PK, FK, restricciones y procedencia:
 [HuellaRed](practica9-12/referencias/huellared.md), [sismos](practica9-12/referencias/almacen-asignado.md),
 [universidad](practica9-12/referencias/universidad_avanzada.md). Deben acompañar cualquier revisión técnica.
@@ -84,9 +84,8 @@ docker compose run --rm tareas consulta --archivo practica9-12/consultas/01-proy
 docker compose run --rm tareas consultas --grupo 3.1
 docker compose run --rm tareas consultas --categoria reuniones
 docker compose run --rm tareas consultas
-# Almacén y cuestionario
+# Almacén
 docker compose run --rm tareas consultas --grupo 3.4
-docker compose run --rm tareas consultas --grupo 3.2
 # Cálculo, usando la muestra temporal idéntica a RelaX
 docker compose run --rm tareas consulta --archivo practica9-12/calculo/01-tuplas.sql --muestra
 # Prueba puntual y todas las implementadas
@@ -109,7 +108,7 @@ Para guardar la consola en PowerShell: añadir `2>&1 | Tee-Object -FilePath sali
 después de crear salida con `New-Item -ItemType Directory -Force salida`. Revisar también
 `$LASTEXITCODE`: una tubería de texto no convierte un error en una prueba aprobada.
 Los CSV y Markdown por consulta se generan en salida/consultas/. `documentar` incorpora los
-reportes existentes en consultas.md y concatena el cuestionario; no inventa resultados ni
+reportes existentes en consultas.md; no inventa resultados ni
 sustituye la explicación manual de por qué cada consulta es correcta.
 
 Categorías de 3.1: proyeccion, condiciones, agregados, agrupacion, reuniones, conjuntos,
@@ -119,8 +118,7 @@ selecciona únicamente los archivos de esa categoría dentro de 3.1.
 ## SQL, migraciones y pruebas
 
 Usar snake_case sin acentos en identificadores, PK/FK del esquema real y columnas explícitas.
-Conservar `-- Pregunta:` en cada consulta. Un archivo por consulta, salvo las diez preguntas
-numeradas de cada mitad del cuestionario. Borrar TODO solo después de implementar y comprobar.
+Conservar `-- Pregunta:` en cada consulta. Un archivo por consulta. Borrar TODO solo después de implementar y comprobar.
 Consultas en transacciones de solo lectura. No incluir órdenes de psql ni control transaccional
 de nivel superior en nuevos SQL: Python controla la transacción.
 
@@ -202,9 +200,9 @@ El flujo usa PostgreSQL 17 y los mismos scripts. PR a practica9-12: modo desarro
 implementadas y estado explícito de pendientes. PR a master: validación estricta y ejecución completa.
 Si falla, abrir Actions, identificar el primer error, reproducirlo con el comando local y corregirlo.
 Los reportes quedan como artifacts incluso si hay fallo. No desactivar aserciones para obtener verde.
-Para evidencia del profesor guardar una captura de un PR que realmente haya fallado y otra del
+Para evidencia del profesor guardar el registro de un PR que realmente haya fallado y otro del
 PR corregido o de otro PR que pase, junto con sus URLs. No fabricar ejecuciones ni historial.
-Nombres: evidencias/gael/5-ci-fallo.png y 5-ci-exito.png. La captura verde de desarrollo no
+Nombres: evidencias/gael/5-ci-fallo.json y 5-ci-exito.json. La captura verde de desarrollo no
 equivale a una entrega completa; el PR final tiene que superar el modo estricto.
 
 ## Checklists
