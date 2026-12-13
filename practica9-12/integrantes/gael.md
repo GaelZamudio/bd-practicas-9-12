@@ -141,7 +141,7 @@ Comprobación: enumerar especies de cada hogar y comparar con el conjunto devuel
 
 ## Explicación personal de un disparador
 
-TODO: seleccionar un disparador integrado del equipo y explicar la regla, evento, granularidad y pruebas con palabras propias.
+La [validación de atenciones](../migraciones/huellared/030-trigger-validacion.sql) compara la fecha propuesta con la del rescate. Para obtenerla hay que buscar primero el animal y después su rescate. La FK solo garantiza que esos registros existen. El disparador se ejecuta antes de insertar cada atención o cambiar su fecha o animal. Acepta una atención el mismo día del rescate y rechaza una anterior con las dos fechas en el mensaje. La [prueba](../pruebas/03-validacion.sql) verifica que la fila rechazada no se guarde. El control se aplica al escribir la atención. Una corrección posterior del rescate requiere revisar también las atenciones existentes.
 
 ## Firma
 

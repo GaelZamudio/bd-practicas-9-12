@@ -39,7 +39,7 @@ ORDER BY d.fecha_adopcion, d.id_animal;
 Cálculo de tuplas:
 
 ```text
-{ d.id_animal, d.id_persona, d.fecha_adopcion | adopcion(d) and exists p ( adopcion(p)
+{ d.id_animal, a.nombre, a.especie, d.id_persona, d.fecha_adopcion | animal(a) and a.id_animal = d.id_animal and adopcion(d) and exists p ( adopcion(p)
     and p.id_animal = d.id_animal and p.id_persona != d.id_persona
     and p.fecha_devolucion <= d.fecha_adopcion ) }
 ```
@@ -92,8 +92,8 @@ ORDER BY a.especie;
 
 ```text
 primera ← γ id_animal; MIN(fecha_adopcion) → fecha_adopcion (adopcion)
-γ especie; COUNT(*), AVG(fecha_adopcion − fecha_rescate) (
-   primera ⨝ animal ⨝ id_rescate rescate )
+datos ← π especie, id_animal, (fecha_adopcion − DATE(fecha_hora)) → dias (primera ⨝ animal ⨝ rescate)
+γ especie; COUNT(*) → adopciones, ROUND(AVG(dias),1) → dias_promedio, MIN(dias) → dias_minimo, MAX(dias) → dias_maximo (datos)
 ```
 
 Resultado: **3 filas**.
@@ -174,7 +174,7 @@ Comprobación: Contando aparte con `SELECT id_animal FROM estancia GROUP BY id_a
 
 ## Explicación personal de un disparador
 
-TODO: completar cuando José suba los disparadores del 4.2 (todavía no están en el repositorio).
+La [próxima dosis](../migraciones/huellared/032-trigger-derivado.sql) depende de dos datos que pueden cambiar por separado. Antes de guardar una vacunación, PostgreSQL suma a la fecha de atención el intervalo del catálogo. Si no hay intervalo, deja la fecha en NULL. Cambiar la fecha de una atención actualiza su vacunación. Cambiar el intervalo afecta a todas las aplicaciones de esa vacuna. La [prueba](../pruebas/05-derivado.sql) comprueba ambas rutas y la restauración del intervalo.
 
 ## Firma
 
